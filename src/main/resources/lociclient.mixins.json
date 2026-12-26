@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "loci.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["TitleScreenMixin", "HudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
